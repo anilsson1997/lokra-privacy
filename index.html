@@ -14,10 +14,10 @@
 <body>
 <main>
 <h1>Privacy Policy for Loknu</h1>
-<p>Last updated: December 2026</p>
-<p>Loknu is an app lock for Android. This policy describes which data the app processes.</p>
+<p>Last updated: January 2027</p>
+<p>Loknu (package name <code>app.lokra</code>) is an app lock for Android. This policy describes which data the app processes.</p>
 <h2>In short</h2>
-<p>Loknu has no account, no server of its own, no ads and no analytics. The free version has no internet permission. Everything Loknu stores stays on your device.</p>
+<p>Loknu has no account, no server of its own, no ads and no analytics. The free version has no internet permission. Everything Loknu stores stays on your device, unless you share or export it yourself.</p>
 <h2>What is stored on your device</h2>
 <ul>
   <li>The apps you want to lock, your scenes and settings.</li>
@@ -25,10 +25,16 @@
   <li>Salted hashes of your emergency codes, never the codes themselves.</li>
   <li>Start and end of your locks, short looks with the purpose you chose, and earned badges. Loknu uses these to work out your weekly goal, streaks and tap budget.</li>
   <li>How often the lock screen came up instead of an app, as a number per day and time of day, without the name of the app and for at most 60 days.</li>
+  <li>For apps with a daily limit: the package name, the seconds used and the number of openings of the current day. The next day starts from zero.</li>
+  <li>The activity log, only if you turn it on: which app opened when and what Loknu did, for at most 24 hours and 500 entries. In versions before 2.4.0 the log was on from the start and could be turned off.</li>
 </ul>
-<p>This data is not transmitted. Android backup is switched off. Uninstalling the app deletes the data.</p>
+<p>This data is not transmitted. Android backup is switched off.</p>
+<h2>How long data is kept and how to delete it</h2>
+<p>The periods above apply by themselves. Your settings, locks, short looks and badges stay until you change or remove them, or until you uninstall Loknu. You can delete the activity log in the app at any time. Uninstalling Loknu, or clearing its storage in the Android settings, deletes everything. Files you exported or shared yourself stay where you saved them.</p>
+<h2>Security</h2>
+<p>Loknu keeps its data in the private storage of the app, which Android closes to other apps. On devices with storage encryption it is encrypted together with the device. A backup file you create yourself is encrypted. The version on Google Play has no internet permission and cannot send data.</p>
 <h2>Accessibility service</h2>
-<p>Loknu uses Android's accessibility service (AccessibilityService API) to detect which app is opening. It reads only the package name of that app. It does not read screen content, text or input. The package name is used only to decide whether to show the lock screen. It is not stored, except in the local history when you take a short look at a locked app.</p>
+<p>Loknu uses Android's accessibility service (AccessibilityService API) to detect which app is opening. It reads only the package name of that app. It does not read screen content, text or input. The package name is used to decide whether to show the lock screen and to count the time of apps with a daily limit. It is stored in three cases only: in the local history when you take a short look at a locked app, in the count of the current day for apps with a daily limit, and in the activity log if you turn it on.</p>
 <h2>Steps</h2>
 <p>Only if you turn on “Steps earn minutes”, Loknu reads today's step count, from your phone's step sensor (physical activity permission) and, if you connect it, from Health Connect (read access to steps only). Only daily totals of the last 60 days are stored, on your device, to convert them into minutes and for the weekly review. Loknu does not transmit or share this data, does not use it for advertising and writes nothing to Health Connect. The use of data from Health Connect follows the Health Connect Permissions policy, including its Limited Use requirements. You can withdraw the permissions at any time in Android settings or in Health Connect.</p>
 <h2>NFC</h2>
@@ -36,16 +42,16 @@
 <h2>Camera</h2>
 <p>Loknu asks for the camera only if you use a QR code or barcode as a tag. The pictures are searched for a code on your device and discarded at once, never stored and never transmitted. Of the code Loknu stores only a SHA-256 hash, never its content.</p>
 <h2>Notifications of locked apps</h2>
-<p>Only if you choose "Only locked apps quiet" for a scene and allow the access in Android, Loknu hides new notifications of the locked apps. For this Loknu reads the package name, never titles, texts or senders. It stores the package name and time in the activity log (at most 24 hours, can be switched off) and the number per app until the scene ends. None of it is transmitted.</p>
+<p>Only if you choose "Only locked apps quiet" for a scene and allow the access in Android, Loknu hides new notifications of the locked apps. For this Loknu reads the package name, never titles, texts or senders. It keeps the number per app until the scene ends and, if you turned the activity log on, the package name and time there for at most 24 hours. None of it is transmitted.</p>
 <h2>Triggers for scenes</h2>
 <p>A scene can start by itself. Every trigger is off until you choose it, and everything stays on your device.</p>
 <p>Bluetooth: Loknu reads the name and address of your paired devices and stores the one you choose.</p>
-<p>Wi-Fi: Android tells the name of a Wi-Fi network only to apps with access to the precise location. Loknu therefore asks for this access while the app is in use, not in the background. It only reads the name of the connected network, never your location, and stores only the name you choose yourself.</p>
+<p>Wi-Fi (not in the version on Google Play, which never asks for your location): Android tells the name of a Wi-Fi network only to apps with access to the precise location. Loknu therefore asks for this access while the app is in use, not in the background. It only reads the name of the connected network, never your location, and stores only the name you choose yourself.</p>
 <p>You can withdraw each access in the Android settings at any time. A backup you create yourself contains this data encrypted.</p>
 <h2>Notifications</h2>
 <p>Loknu shows local notifications, for example when a lock is paused after a restart. There are no push messages from a server.</p>
 <h2>Contact</h2>
-<p>Questions about privacy: use the developer contact address shown on Loknu's Google Play page.</p>
+<p>Questions about privacy, or a request about your data: <a href="mailto:loknu@nilsson.space">loknu@nilsson.space</a>. The developer of Loknu is the one named on its Google Play page.</p>
 </main>
 </body>
 </html>
